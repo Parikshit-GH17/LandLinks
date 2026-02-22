@@ -1,0 +1,85 @@
+/* .agents-page {
+  padding: 50px 20px;
+  background-color: #f5f9ff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.agents-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.agents-header h2 {
+  color: #003366;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.agents-header p {
+  color: #555;
+  font-size: 1rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.agents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.agent-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.agent-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.agent-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #003366;
+}
+
+.agent-card h3 {
+  color: #003366;
+  margin-bottom: 5px;
+  font-size: 1.2rem;
+}
+
+.agent-title {
+  color: #00509e;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.agent-desc {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.agent-contact {
+  background-color: #f0f6ff;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.agent-contact p {
+  margin: 5px 0;
+} */

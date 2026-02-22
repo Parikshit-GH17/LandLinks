@@ -1,0 +1,15 @@
+
+@import "./Login.css";
+
+/* You can reuse the same styles as Login.css */
+.auth-title {
+  color: #fff;
+}
+
+.auth-button {
+  background: #27ae60;
+}
+
+.auth-button:hover {
+  background: #1f8a4d;
+}
